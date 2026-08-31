@@ -1,0 +1,142 @@
+{
+  "name": "Cendre Hard",
+  "palette": {
+    "colors": [
+      "#201b19",
+      "#d1766e",
+      "#99af6b",
+      "#fcba81",
+      "#58bdff",
+      "#9480ba",
+      "#4e89a2",
+      "#a09384",
+      "#73665b",
+      "#d25780",
+      "#43b16a",
+      "#f4a21c",
+      "#8bcfff",
+      "#a692cd",
+      "#20c9cb",
+      "#e6d5c2"
+    ],
+    "mode": "dark",
+    "lightMode": false,
+    "extendedColors": {
+      "accent": "#ea9875",
+      "cursor": "#ea9875",
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "selection_foreground": "#e6d5c2",
+      "selection_background": "#2f1e17",
+      "selection": "#2f1e17",
+      "dark_bg": "#0f0c0a",
+      "darker_bg": "#0f0c0a",
+      "lighter_bg": "#201b19",
+      "muted": "#73665b",
+      "orange": "#ea9875",
+      "brown": "#362f2c"
+    },
+    "nativeColors": {
+      "hyprland_active_border": "45deg #ea9875 #d1766e",
+      "hyprland_inactive_border": "#362f2c"
+    },
+    "lockedColors": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  },
+  "adjustments": {
+    "brightness": 0,
+    "contrast": 0,
+    "saturation": 0,
+    "warmth": 0
+  },
+  "appOverrides": {
+    "foot": {
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "cursor": "#ea9875",
+      "selection_background": "#2f1e17",
+      "selection_foreground": "#e6d5c2",
+      "black": "#201b19",
+      "red": "#d1766e",
+      "green": "#99af6b",
+      "yellow": "#fcba81",
+      "blue": "#58bdff",
+      "magenta": "#9480ba",
+      "cyan": "#4e89a2",
+      "white": "#a09384",
+      "bright_black": "#73665b",
+      "bright_red": "#d25780",
+      "bright_green": "#43b16a",
+      "bright_yellow": "#f4a21c",
+      "bright_blue": "#8bcfff",
+      "bright_magenta": "#a692cd",
+      "bright_cyan": "#20c9cb",
+      "bright_white": "#e6d5c2"
+    },
+    "kitty": {
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "cursor": "#ea9875",
+      "selection_background": "#2f1e17",
+      "selection_foreground": "#e6d5c2",
+      "accent": "#ea9875",
+      "muted": "#73665b"
+    },
+    "alacritty": {
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "cursor": "#ea9875",
+      "selection_background": "#2f1e17",
+      "selection_foreground": "#e6d5c2"
+    },
+    "ghostty": {
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "cursor": "#ea9875",
+      "selection_background": "#2f1e17",
+      "selection_foreground": "#e6d5c2"
+    },
+    "btop": {
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "accent": "#ea9875",
+      "lighter_bg": "#2a2422",
+      "muted": "#73665b",
+      "magenta": "#ea9875",
+      "green": "#4e89a2",
+      "red": "#99af6b",
+      "cyan": "#ea9875",
+      "yellow": "#fcba81",
+      "blue": "#fcba81"
+    },
+    "neovim": {
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "dark_bg": "#0f0c0a",
+      "darker_bg": "#0f0c0a",
+      "lighter_bg": "#201b19",
+      "accent": "#ea9875",
+      "cursor": "#ea9875",
+      "muted": "#73665b"
+    },
+    "zed": {
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "accent": "#ea9875",
+      "dark_bg": "#0f0c0a",
+      "lighter_bg": "#201b19"
+    },
+    "vscode": {
+      "background": "#171311",
+      "foreground": "#e6d5c2",
+      "accent": "#ea9875",
+      "dark_bg": "#0f0c0a",
+      "selection": "#2f1e17"
+    }
+  },
+  "settings": {
+    "includeNeovim": true,
+    "includeZed": true,
+    "includeVscode": true
+  },
+  "timestamp": 1725062400000
+}
