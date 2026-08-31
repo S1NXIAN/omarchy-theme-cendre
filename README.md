@@ -8,13 +8,13 @@
 ## Installation
 
 ```bash
-omarchy theme install https://github.com/S1NXIAN/cendre.git
+omarchy theme install https://github.com/S1NXIAN/omarchy-theme-cendre.git
 ```
 
 Or switch directly if cloned locally:
 
 ```bash
-cp -r ~/Projects/cendre ~/.config/omarchy/themes/cendre
+cp -r ~/Projects/omarchy-theme-cendre ~/.config/omarchy/themes/cendre
 omarchy theme set cendre
 ```
 
@@ -23,13 +23,13 @@ omarchy theme set cendre
 Import `blueprint.json` into Aether:
 
 ```bash
-aether --import-blueprint ~/Projects/cendre/blueprint.json
+aether --import-blueprint ~/Projects/omarchy-theme-cendre/blueprint.json
 ```
 
 Or copy to Aether blueprints directory:
 
 ```bash
-cp ~/Projects/cendre/blueprint.json ~/.config/aether/blueprints/cendre-hard.json
+cp ~/Projects/omarchy-theme-cendre/blueprint.json ~/.config/aether/blueprints/cendre-hard.json
 ```
 
 ---
