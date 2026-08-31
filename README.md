@@ -7,10 +7,8 @@
 
 ## Installation
 
-### Omarchy (One Command)
-
 ```bash
-omarchy theme install https://github.com/<your-username>/cendre.git
+omarchy theme install https://github.com/S1NXIAN/cendre.git
 ```
 
 Or switch directly if cloned locally:
